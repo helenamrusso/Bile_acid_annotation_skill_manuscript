@@ -19,14 +19,14 @@ Each folder in `Figures` holds the figure as it appears in the manuscript, the J
 | Fig. 1c, transcription error | `Figures/Figure_1/Code/Figure_1c.ipynb` | `Figure1c_source_data.tsv` |
 | Fig. 1d, confusion matrix | `Figures/Figure_1/Code/Figure_1d.ipynb` | `Figure1d_e_source_data.tsv` |
 | Fig. 1e, initial test by ion form | `Figures/Figure_1/Code/Figure_1e.ipynb` | `Figure1d_e_source_data.tsv` |
-| Fig. 1f, BILELIB19 by ion form | `Figures/Figure_1/Code/Figure_1f.ipynb` | `Figure1f_SuppFigure2_source_data.tsv` |
-| Fig. 1g, consistency between replicates | to be added | |
+| Fig. 1f, BILELIB19 by ion form | `Figures/Figure_1/Code/Figure_1f.ipynb` | `Figure1f_g_SuppFigure2_source_data.tsv` |
+| Fig. 1g, consistency between replicates | `Figures/Figure_1/Code/Figure_1g.ipynb` | `Figure1f_g_SuppFigure2_source_data.tsv` |
 | Fig. 2, deoxycholic acid–gabapentin | `Figures/Figure_2/Code/Figure_2_DCA_gabapentin.ipynb` | MassIVE MSV000103990 |
 | Fig. 2, 12-keto lithocholic acid–oleic acid | `Figures/Figure_2/Code/Figure_2_12ketoLCA_oleic_acid.ipynb` | MassIVE MSV000103990 |
 | Fig. 2, deoxycholic acid–lamivudine | `Figures/Figure_2/Code/Figure_2_DCA_lamivudine.ipynb` | MassIVE MSV000103990 |
 | Fig. 2, deoxycholic acid–emtricitabine | `Figures/Figure_2/Code/Figure_2_DCA_emtricitabine.ipynb` | MassIVE MSV000103990 |
 | Supplementary Fig. 1 | no code (workflow scheme) | |
-| Supplementary Fig. 2, calls per spectrum | `Figures/Supplementary_Figure_2/Code/Supplementary_Figure_2.ipynb` | `Figures/Figure_1/Source_data/Figure1f_SuppFigure2_source_data.tsv` |
+| Supplementary Fig. 2, calls per spectrum | `Figures/Supplementary_Figure_2/Code/Supplementary_Figure_2.ipynb` | `Figures/Figure_1/Source_data/Figure1f_g_SuppFigure2_source_data.tsv` |
 
 ---
 
