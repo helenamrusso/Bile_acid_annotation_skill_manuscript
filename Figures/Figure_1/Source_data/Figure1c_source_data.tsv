@@ -1,0 +1,20 @@
+Master Index (Oneshoting):		
+Field	WER	CER
+BAX number	15.40%	5.40%
+Name	10.10%	8.30%
+Sample type	15.80%	18.30%
+Text fields combined	12.30%	9.40%
+Methods	65.80%	66.90%
+Notes	220%	230%
+Overall	31.80%	27.20%
+		
+Master Index After: 		
+Column	WER	CER
+BAX_number	0%	0%
+name	0%	0%
+sample_type	0%	0%
+technique grid (126 cells)	0%	0%
+num_samples	5.60%	5.30%
+notes	5.30%	3.30%
+section	31.60%	21.80%
+Overall	8.10%	11.10%

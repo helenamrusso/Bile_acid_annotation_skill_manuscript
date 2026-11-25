@@ -1,0 +1,8 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+
+# raw LC-MS/MS files are deposited in MassIVE (MSV000103990)
+Figures/Figure_2/Raw_data/
+*.mzML
+*.raw
