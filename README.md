@@ -58,4 +58,4 @@ Gonçalves Nunes WD\*, Ting J\*, Patan A, Agongo J, Wang CX, Gouda H, Deleray V,
 
 ## Contact
 
-For questions about these scripts, please contact hmannochiorusso@health.ucsd.edu
+For questions about these scripts, please contact hmannochiorusso@health.ucsd.edu or Wilhan (wdnunes@health.ucsd.edu)
